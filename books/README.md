@@ -4,10 +4,10 @@
 
 This directory hosts the lightweight preview PDF editions of the bilingual theoretical and methodological monograph accompanying the **RELIC** (*Recomposable Ecosystem Library for Integrated Coupling*) framework:
 
-- **English Edition:** *Methods of Ecological Analysis: Mathematical Foundations, Structure-Preserving Discretization, and Differentiable Earth System Coupling* (4,264 pages: Prologue + 6 Volumes, 30 Chapters, 169 Sections)
-- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,700 页：序章 + 六卷 30 章、169 节）
+- **English Edition:** *Methods of Ecological Analysis: Mathematical Foundations of Relational Structure, Dynamic Function, and Empirical Identification* (4,456 pages: Prologue + 6 Volumes, 30 Chapters, 178 Sections, 352 Subtopics + 98-Model Catalog)
+- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,870 页：序章 + 六卷 30 章、178 节、352 子题 + 九十八条目模型谱系总目录）
 
-> **Note:** Only compiled PDF editions are distributed. High-resolution 200-dpi reading editions and lossless 600-dpi print editions are attached as downloadable assets on **[GitHub Releases (`v1.0.0`)](https://github.com/AyinMostima/RELIC/releases/tag/v1.0.0)**.
+> **Note:** Only compiled PDF editions are distributed (updated 2026-11-28 with strict zero-forward-dependency prerequisite DAG across all 30 chapters, Volume II Chapter 11 Part D formal logic & model-theory boundary, Chapter 30 D1--D8 / C1--C13 / MIP synthesis tables & zero-leakage FNS 2019 four-paradigm heatwave benchmark, and the backmatter 98-entry Earth-system & ecological model catalog). High-resolution 200-dpi reading editions and lossless 600-dpi print editions are attached as downloadable assets on **[GitHub Releases (`v1.0.0`)](https://github.com/AyinMostima/RELIC/releases/tag/v1.0.0)**.
 
 ---
 
@@ -17,31 +17,31 @@ This directory hosts the lightweight preview PDF editions of the bilingual theor
 
 | Edition / 版本 | File in `books/` | Pages / 页数 | Size / 大小 | Scope & Recommended Use / 内容与用途 |
 | :--- | :--- | ---: | ---: | :--- |
-| **English Sample Preview**<br>(英文精要速览版) | [`Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | 170 | 5.44 MiB | Renders directly inside GitHub's browser PDF viewer: Cover, Preface, Reading Guide, Complete 30-Chapter Table of Contents, Prologue, and Afterword. |
-| **Chinese Sample Preview**<br>(中文精要速览版) | [`Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf) | 136 | 7.43 MiB | 支持 GitHub 网页直接在线预览：封面、序言、阅读导引、六卷 30 章完整总目录、序章与后记。 |
-| **English Compact Full-Page Preview**<br>(英文全书轻量预览版) | [`Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | 4,264 | 52.16 MiB | Complete 4,264-page English monograph with compressed raster figures (`< 100 MiB` Git limit) and full vector equations/text. |
-| **Chinese Compact Full-Page Preview**<br>(中文全书轻量预览版) | [`Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | 3,700 | 74.16 MiB | 完整 3,700 页中文合订本轻量预览版（保留全部矢量公式与正文书签，插图轻量化压缩以适配 Git 仓库体积限制）。 |
+| **English Sample Preview**<br>(英文精要速览版) | [`Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | 177 | 6.05 MiB | Renders directly inside GitHub's browser PDF viewer: Cover, Preface, Reading Guide, Complete 30-Chapter Table of Contents, Prologue, and Afterword. |
+| **Chinese Sample Preview**<br>(中文精要速览版) | [`Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf) | 139 | 7.67 MiB | 支持 GitHub 网页直接在线预览：封面、序言、阅读导引、六卷 30 章完整总目录、序章与后记。 |
+| **English Compact Full-Page Preview**<br>(英文全书轻量预览版) | [`Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | 4,456 | 61.35 MiB | Complete 4,456-page English monograph with compressed raster figures (`< 100 MiB` Git limit) and full vector equations, figures, text, and 708 bookmarks. |
+| **Chinese Compact Full-Page Preview**<br>(中文全书轻量预览版) | [`Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | 3,870 | 77.33 MiB | 完整 3,870 页中文合订本轻量预览版（保留全部矢量公式、矢量插图与 708 项正文书签，位图轻量化压缩以适配 Git 仓库体积限制）。 |
 
 ### 2. High-Resolution & Lossless Print Editions on GitHub Releases (`v1.0.0` 高清阅读版与印刷原版)
 
 | Edition / 版本 | Release Asset (`v1.0.0`) | Pages / 页数 | Size / 大小 | Resolution / 规格 |
 | :--- | :--- | ---: | ---: | :--- |
-| **English 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) | 4,264 | 93.5 MiB | Complete 4,264 pages, 200-dpi figures for tablet and desktop reading |
-| **Chinese 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) | 3,700 | 114.1 MiB | 完整 3,700 页，200 dpi 插图桌面高清阅读版 |
-| **English 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) | 4,264 | 1.28 GiB | Complete 4,264 pages, archival 600-dpi lossless figures |
-| **Chinese 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) | 3,700 | 996.7 MiB | 完整 3,700 页，600 dpi 无损印刷典藏版 |
+| **English 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) | 4,456 | 95.1 MiB | Complete 4,456 pages, 200-dpi figures for tablet and desktop reading |
+| **Chinese 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) | 3,870 | 116.2 MiB | 完整 3,870 页，200 dpi 插图桌面高清阅读版 |
+| **English 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) | 4,456 | 1.28 GiB | Complete 4,456 pages, archival 600-dpi lossless figures |
+| **Chinese 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) | 3,870 | 998.6 MiB | 完整 3,870 页，600 dpi 无损印刷典藏版 |
 
 ---
 
 ## Six-Volume Architecture / 全书六卷三十章结构
 
-1. **Prologue (序章):** Global Ecological Systems, Structure-Function Relations, and Five Discrepancy Channels ($E_1$--$E_5$)
-2. **Volume I (Chapters 1--5 | 第一卷：账本、类型与有限维动力基础):** Conservation Ledgers, Scientific Quantity Type Quads/Quintuples, Real Analysis, Metzler/M-Matrices, Left-Nullspace Stoichiometry, and ODE Memory Kernels
-3. **Volume II (Chapters 6--10 | 第二卷：测度、泛函与弯曲空间外微分):** Measure Theory, Jensen Curvature Gaps, Sobolev Spaces, Differential Forms, Generalized Stokes Theorem, Discrete Exterior Calculus (DEC), and Hodge Stars
-4. **Volume III (Chapters 11--14 | 第三卷：代数范畴与热力学哈密顿几何):** Monoidal Categories, Typed Cochain Morphisms, Port-Hamiltonian Systems (IPHS), GENERIC Double Degeneracy, and Bounded Irreversible Hamiltonian-Stochastic Systems (BIHSS)
-5. **Volume IV (Chapters 15--21 | 第四卷：五大圈层生物地球化学机理):** Atmosphere (Radiation, MOST Turbulence, Gas-Phase Photochemistry), Hydrosphere (Unified FVM, Richards Equation, Snow), Biosphere (FvCB Photosynthesis, Medlyn Stomata, Leaf-to-Canopy BVOC Synthesis), Pedosphere (Multi-Pool C-N-P, Freeze-Thaw ALE), and Anthroposphere
-6. **Volume V (Chapters 22--26 | 第五卷：保结构跨尺度耦合、刚性分裂与随机过程):** Adjoint Conservative Remapping, Quotient-Fibre Closure Obstructions, Lie/Strang Operator Splitting, Saltation Matrices at Kinks, SDEs, Gillespie Jump Processes, and Structural Causal Models
-7. **Volume VI (Chapters 27--30 | 第六卷：可辨识性、可微同化与 RELIC 治理架构):** Variable Projection (VarPro), Structural Identifiability, Discrete Adjoint Checkpointing, 3D-Var/EnKF/HMC Data Assimilation, GraphIR Compilation, Multi-Rate Savepoint Transactions, and L1--L4 / I1--I7 Verification
+1. **Prologue (序章):** Global Ecological Systems, Structure-Function Relations, Observational Equivalence, and Five Discrepancy Channels ($E_1$--$E_5$)
+2. **Volume I (Chapters 1--5 | 第一卷：生态系统收支结构与数学物理基础):** Conservation Ledgers, Scientific Quantity Type Quintuples, Real Analysis & Finite-Horizon Metastability, Metzler/M-Matrices, Left-Nullspace Stoichiometry, and ODE/CFL Numerical Stability
+3. **Volume II (Chapters 6--11 | 第二卷：高阶分析、流形拓扑、离散外微分与代数范畴):** Measure Theory & Egorov Pulse Exceptions, Functional Analysis & Weak Convergence, Compactness & Choice Principles, Differential Forms, Generalized Stokes Theorem, Discrete Exterior Calculus (DEC), Monoidal Categories, and Chapter 11 Part D (First-Order Model Theory, Gödel/Turing/Rice Boundaries, Specker Sequences, Reverse Mathematics, and Kripke Modal Bisimulation)
+4. **Volume III (Chapters 12--16 | 第三卷：非平衡热力学结构与可组合生态模型架构):** Irreversible Port-Hamiltonian Systems (IPHS), GENERIC Double Degeneracy, Bounded Irreversible Hamiltonian-Stochastic Systems (BIHSS), GraphIR Compilation, and Composable Savepoint Governance
+5. **Volume IV (Chapters 17--24 | 第四卷：生态系统跨圈层物质与能量过程):** Atmosphere (Radiation, MOST Turbulence, Gas-Phase Photochemistry), Hydrosphere (Unified FVM, Richards Equation, Snow), Biosphere (FvCB Photosynthesis, Medlyn Stomata, Leaf-to-Canopy BVOC Synthesis), Pedosphere (Multi-Pool C-N-P, Freeze-Thaw ALE), Isotopes, and Anthroposphere
+6. **Volume V (Chapters 25--28 | 第五卷：跨尺度保结构映射、多速率积分与统计同化):** Adjoint Conservative Remapping, Quotient-Fibre Closure Obstructions, Lie/Strang Operator Splitting, Saltation Matrices at Kinks, Variable Projection (VarPro), Structural Identifiability, Discrete Adjoint Checkpointing, and 3D-Var/EnKF/HMC Data Assimilation
+7. **Volume VI & Backmatter (Chapters 29--30 + Reference Catalogs | 第六卷：跨圈层综合模拟、模型核验与学科前沿):** Integrated Cross-Sphere Benchmarks, L1--L4 / I1--I7 Verification, Eight Historical Ecological Axiomatizations (D1--D8), Three Philosophy-of-Science Reading Clusters (C1--C13), Zero-Leakage FNS 2019 Four-Paradigm Heatwave Benchmark, Restricted Bisimulation & Fourfold Completeness, plus Backmatter Concept/Symbol/Terminology Indexes and the **98-Entry Earth-System & Ecological Model Catalog**
 
 ---
 

@@ -449,13 +449,13 @@ Both paths adapt a process into the existing Functor and simulator lifecycle. Ne
 
 RELIC is accompanied by a comprehensive six-volume, 30-chapter theoretical and methodological monograph authored by **Yuchong Long (隆宇翀)** in both English and Chinese PDF editions (see [`books/`](books/)):
 
-- **English Edition:** *Methods of Ecological Analysis* (4,264 pages: Prologue + 6 Volumes, 30 Chapters, 169 Sections)
-- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,700 页：序章 + 六卷 30 章、169 节）
+- **English Edition:** *Methods of Ecological Analysis* (4,456 pages: Prologue + 6 Volumes, 30 Chapters, 178 Sections, 352 Subtopics + 98-Model Catalog)
+- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,870 页：序章 + 六卷 30 章、178 节、352 子题 + 九十八条目模型谱系总目录）
 
-| Edition / 版本 | In-Repo Sample Preview (`< 8 MiB`, inline viewer) | In-Repo Compact Full-Page Preview (`< 75 MiB`) | High-Res 200-dpi & Lossless 600-dpi Print PDFs (GitHub Release `v1.0.0`) |
+| Edition / 版本 | In-Repo Sample Preview (`< 8 MiB`, inline viewer) | In-Repo Compact Full-Page Preview (`< 80 MiB`) | High-Res 200-dpi & Lossless 600-dpi Print PDFs (GitHub Release `v1.0.0`) |
 | :--- | :--- | :--- | :--- |
-| **English** | [`EN_Sample_Preview.pdf` (170 pp., 5.4 MiB)](books/Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | [`EN_Compact_Preview.pdf` (4,264 pp., 52.2 MiB)](books/Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | [`EN_Preview_200dpi.pdf` (93.5 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) · [`EN_Full_600dpi.pdf` (1.28 GiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) |
-| **中文版 (Chinese)** | [`CN_Sample_Preview.pdf` (136 页, 7.4 MiB)](books/Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf) | [`CN_Compact_Preview.pdf` (3,700 页, 74.2 MiB)](books/Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | [`CN_Preview_200dpi.pdf` (114.1 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) · [`CN_Full_600dpi.pdf` (996.7 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) |
+| **English** | [`EN_Sample_Preview.pdf` (177 pp., 6.1 MiB)](books/Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | [`EN_Compact_Preview.pdf` (4,456 pp., 61.4 MiB)](books/Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | [`EN_Preview_200dpi.pdf` (95.1 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) · [`EN_Full_600dpi.pdf` (1.28 GiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) |
+| **中文版 (Chinese)** | [`CN_Sample_Preview.pdf` (139 页, 7.7 MiB)](books/Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf) | [`CN_Compact_Preview.pdf` (3,870 页, 77.3 MiB)](books/Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | [`CN_Preview_200dpi.pdf` (116.2 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) · [`CN_Full_600dpi.pdf` (998.6 MiB)](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) |
 
 Hands-on executable notebooks (`00`--`29`) and theory scripts paired with the 30 chapters are located in [`tutorial/`](tutorial/).
 

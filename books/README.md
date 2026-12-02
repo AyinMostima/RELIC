@@ -4,10 +4,10 @@
 
 This directory hosts the lightweight preview PDF editions of the bilingual theoretical and methodological monograph accompanying the **RELIC** (*Recomposable Ecosystem Library for Integrated Coupling*) framework:
 
-- **English Edition:** *Methods of Ecological Analysis: Mathematical Foundations of Relational Structure, Dynamic Function, and Empirical Identification* (4,456 pages: Prologue + 6 Volumes, 30 Chapters, 178 Sections, 352 Subtopics + 98-Model Catalog)
-- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,870 页：序章 + 六卷 30 章、178 节、352 子题 + 九十八条目模型谱系总目录）
+- **English Edition:** *Methods of Ecological Analysis: Mathematical Foundations of Relational Structure, Dynamic Function, and Empirical Identification* (4,464 pages: Prologue + 6 Volumes, 30 Chapters, 178 Sections, 352 Subtopics + 98-Model Catalog, 285 References)
+- **Chinese Edition (中文版):** 《生态学分析方法》（全书 3,877 页：序章 + 六卷 30 章、178 节、352 子题 + 九十八条目模型谱系总目录，285 条文献）
 
-> **Note:** Only compiled PDF editions are distributed (updated 2026-11-28 with strict zero-forward-dependency prerequisite DAG across all 30 chapters, Volume II Chapter 11 Part D formal logic & model-theory boundary, Chapter 30 D1--D8 / C1--C13 / MIP synthesis tables & zero-leakage FNS 2019 four-paradigm heatwave benchmark, and the backmatter 98-entry Earth-system & ecological model catalog). High-resolution 200-dpi reading editions and lossless 600-dpi print editions are attached as downloadable assets on **[GitHub Releases (`v1.0.0`)](https://github.com/AyinMostima/RELIC/releases/tag/v1.0.0)**.
+> **Note:** Only compiled PDF editions are distributed (in-repo editions updated 2026-12-02 with complete narrative integration of the philosophy-of-science and formal-logic foundations—including Duhem–Quine holism, Cantor/Hilbert/Church–Turing boundaries, finite-horizon closure, and restricted modeling across the Prologue and Chapters 1--3, 5--8, 11, 23, 25, 28, and 30; strict zero-forward-dependency prerequisite DAG across all 30 chapters, Volume II Chapter 11 Part D, Chapter 30 D1--D8 / C1--C13 / MIP synthesis tables & zero-leakage FNS 2019 four-paradigm heatwave benchmark, and the backmatter 98-entry Earth-system & ecological model catalog). High-resolution 200-dpi reading editions and lossless 600-dpi print editions are attached as downloadable assets on **[GitHub Releases (`v1.0.0`)](https://github.com/AyinMostima/RELIC/releases/tag/v1.0.0)**.
 
 ---
 
@@ -17,19 +17,19 @@ This directory hosts the lightweight preview PDF editions of the bilingual theor
 
 | Edition / 版本 | File in `books/` | Pages / 页数 | Size / 大小 | Scope & Recommended Use / 内容与用途 |
 | :--- | :--- | ---: | ---: | :--- |
-| **English Sample Preview**<br>(英文精要速览版) | [`Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | 177 | 6.05 MiB | Renders directly inside GitHub's browser PDF viewer: Cover, Preface, Reading Guide, Complete 30-Chapter Table of Contents, Prologue, and Afterword. |
+| **English Sample Preview**<br>(英文精要速览版) | [`Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Sample_Preview.pdf) | 178 | 6.04 MiB | Renders directly inside GitHub's browser PDF viewer: Cover, Preface, Reading Guide, Complete 30-Chapter Table of Contents, Prologue, and Afterword. |
 | **Chinese Sample Preview**<br>(中文精要速览版) | [`Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Sample_Preview.pdf) | 139 | 7.67 MiB | 支持 GitHub 网页直接在线预览：封面、序言、阅读导引、六卷 30 章完整总目录、序章与后记。 |
-| **English Compact Full-Page Preview**<br>(英文全书轻量预览版) | [`Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | 4,456 | 61.35 MiB | Complete 4,456-page English monograph with compressed raster figures (`< 100 MiB` Git limit) and full vector equations, figures, text, and 708 bookmarks. |
-| **Chinese Compact Full-Page Preview**<br>(中文全书轻量预览版) | [`Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | 3,870 | 77.33 MiB | 完整 3,870 页中文合订本轻量预览版（保留全部矢量公式、矢量插图与 708 项正文书签，位图轻量化压缩以适配 Git 仓库体积限制）。 |
+| **English Compact Full-Page Preview**<br>(英文全书轻量预览版) | [`Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_EN_Compact_Preview.pdf) | 4,464 | 61.41 MiB | Complete 4,464-page English monograph with compressed raster figures (`< 100 MiB` Git limit) and full vector equations, figures, text, and 708 bookmarks. |
+| **Chinese Compact Full-Page Preview**<br>(中文全书轻量预览版) | [`Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf`](Methods_of_Ecological_Analysis_CN_Compact_Preview.pdf) | 3,877 | 77.38 MiB | 完整 3,877 页中文合订本轻量预览版（保留全部矢量公式、矢量插图与 708 项正文书签，位图轻量化压缩以适配 Git 仓库体积限制）。 |
 
 ### 2. High-Resolution & Lossless Print Editions on GitHub Releases (`v1.0.0` 高清阅读版与印刷原版)
 
 | Edition / 版本 | Release Asset (`v1.0.0`) | Pages / 页数 | Size / 大小 | Resolution / 规格 |
 | :--- | :--- | ---: | ---: | :--- |
-| **English 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) | 4,456 | 95.1 MiB | Complete 4,456 pages, 200-dpi figures for tablet and desktop reading |
-| **Chinese 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) | 3,870 | 116.2 MiB | 完整 3,870 页，200 dpi 插图桌面高清阅读版 |
-| **English 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) | 4,456 | 1.28 GiB | Complete 4,456 pages, archival 600-dpi lossless figures |
-| **Chinese 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) | 3,870 | 998.6 MiB | 完整 3,870 页，600 dpi 无损印刷典藏版 |
+| **English 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Preview_200dpi.pdf) | 4,456 | 95.1 MiB | 2026-11-28 release asset (200-dpi figures for tablet and desktop reading) |
+| **Chinese 200-dpi Reading Edition** | [`Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Preview_200dpi.pdf) | 3,870 | 116.2 MiB | 2026-11-28 Release 资产（200 dpi 插图桌面高清阅读版） |
+| **English 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_EN_Full_600dpi.pdf) | 4,456 | 1.28 GiB | 2026-11-28 release asset (archival 600-dpi lossless figures) |
+| **Chinese 600-dpi Lossless Print Edition** | [`Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf`](https://github.com/AyinMostima/RELIC/releases/download/v1.0.0/Methods_of_Ecological_Analysis_CN_Full_600dpi.pdf) | 3,870 | 998.6 MiB | 2026-11-28 Release 资产（600 dpi 无损印刷典藏版） |
 
 ---
 
